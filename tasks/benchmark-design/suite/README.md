@@ -34,6 +34,11 @@ The live fixed-harness invocation and exact JSON schemas remain organizer releas
 Before release, provide both commands, public example plans/events, and a conformance test.
 Do not claim the shared `benchmarks.smoke` command is this full interface.
 
+The [public CPU replay preview](../preview/README.md) shows the proposed timing and
+lifecycle conventions on synthetic events. Its expected results are separate from
+the replay inputs. The preview does not freeze the live schema or prescribe the
+candidate's workload and comparison policy.
+
 ## Required report content
 
 - Suite/config/source identity and referenced raw evidence; no hidden label dependency.

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "prompts": {
+    "p1": {
+      "prompt": "Reply with the single word green.",
+      "expected_answer": "green"
+    }
+  },
+  "example_prefill_deadline_ms": 70,
+  "example_decode_deadline_ms": 40
+}

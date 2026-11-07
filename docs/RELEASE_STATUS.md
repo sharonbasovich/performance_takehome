@@ -4,6 +4,10 @@
 checks are available for exploration. No credits, GPU allocations, timers, or Astra runs
 are issued by this repository. The task budgets and effort estimates remain proposals.
 
+The [candidate handoff](CANDIDATE_HANDOFF.md) and task examples support a
+software rehearsal. Record a separate preflight using actual candidate
+permissions and the frozen resources before opening a task.
+
 | Task | What must exist before invitations |
 | --- | --- |
 | Benchmark design | Validated AMD GPU quickstart, fixed measurement runner/event schemas, public fault/control fixtures, supplied enhanced agent, and a clean end-to-end pilot |

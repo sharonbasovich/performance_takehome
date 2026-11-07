@@ -18,6 +18,26 @@ No GPU, paid dataset, or trade is required.
 
 The [demo input pack](data/README.md) illustrates the interface using fake numbers.
 
+## Inputs and assumptions
+
+Use the frozen evidence pack for the valuation. Outside reading can inform your
+method. Cite it, and use only price, performance, and cost evidence supplied in the
+pack or added to it by the organizer for all candidates.
+
+- Use the case's as-of cutoff and UTC delivery dates. Record why any excluded quote is
+  unavailable, expired, or unsuitable. Compare delivery window, quantity, hardware,
+  region, preemption, SLA, fees, payment timing, and cancellation before treating two
+  quotes as offers for the same product.
+- Identify supplied assumptions such as operator utilization and the buyer discount
+  rate. List any assumptions you add, explain why you need them, and vary the ones
+  that could change the recommendation.
+- Label a directly supported price as observed, a price estimated from imperfect
+  comparables as inferred, and an extrapolated price as modeled. If the evidence
+  cannot support a value, report the gap and what would help close it.
+
+The [practice case](examples/README.md) walks through an unrelated synthetic quote and
+shows how to challenge the result by changing the payment terms or removing evidence.
+
 ## Your job
 
 1. **Make prices comparable.** Account for GPU versus node pricing, actual calendar hours,
@@ -31,8 +51,9 @@ The [demo input pack](data/README.md) illustrates the interface using fake numbe
 4. **Value the reservation.** Show its reserved hours, payment cash flows, fair price,
    and buyer's mark-to-model versus the fixed deal. Expected usage does not reduce the
    bill for reserved capacity. Include discounting, service risk, and cancellation terms.
-5. **Stress-test it.** Show base, cheap-compute, and scarcity scenarios. Explain which
-   assumptions matter most and what extra evidence would reduce uncertainty.
+5. **Stress-test it.** Show base, cheap-compute, and scarcity scenarios. State when the
+   decision changes. Explain which assumptions matter most and what extra evidence
+   would reduce uncertainty.
 
 Each curve node prices capacity reserved throughout a future UTC calendar month—not
 an arbitrary hour or a long-term discount on current usage. Use only information available

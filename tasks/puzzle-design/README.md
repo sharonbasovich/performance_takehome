@@ -16,6 +16,10 @@ No GPU is required.
 - A fresh workspace, allowed authoring tools, and trusted start/submission deadlines.
 - A sandboxed verifier runner and packaging examples.
 
+Before starting the clock, run the [public packaging rehearsal](rehearsal/README.md)
+and confirm the organizer can receive its sample bundle and return a matching
+receipt through the private channel.
+
 ## Your job
 
 1. Design, solve, test, and submit your puzzle within **20 wall-clock minutes**.

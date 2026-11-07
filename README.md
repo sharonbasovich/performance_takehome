@@ -34,6 +34,11 @@ and two trusted clocks; invalid puzzles and infrastructure failures are not wins
 > are not yet pinned. See the [public release status](docs/RELEASE_STATUS.md). Nothing here starts
 > a timer, launches paid resources, or issues credits.
 
+The [candidate handoff](docs/CANDIDATE_HANDOFF.md) gives organizers a checklist
+for rehearsing access, preflight, and submission. See the
+[improvement proposal](docs/TAKEHOME_IMPROVEMENTS.md) for the changes in this
+preview and the checks that require organizer infrastructure.
+
 ## Fork and submit
 
 This is intended to be a **public, read-only upstream**: candidates fork it, work on a

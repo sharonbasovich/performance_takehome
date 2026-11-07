@@ -29,6 +29,14 @@ Organizer start/submission/deadline receipts are authoritative, not local timers
 self-reported timestamps. Publish exact answer-receipt semantics. An answer received
 at or before the deadline counts; later output does not.
 
+Rehearse the complete handoff with the [public sample](rehearsal/README.md) before
+authoring. Record start and deadline in UTC, and have the organizer acknowledge
+the complete bundle with a receive time and SHA-256 digest. Freeze the eligible
+complete bundle at the deadline and make the receipt available to the candidate.
+Specify how the runner handles a partial upload, duplicate final answers, and an
+outage before the candidate starts. Apply the same documented retry policy to
+every candidate.
+
 Astra submits **one final structured answer**. Correct completion ends the attempt;
 a normal wrong answer or voluntary give-up is unsuccessful under this profile. Twenty
 minutes is a maximum, not a requirement to keep spending after completion.

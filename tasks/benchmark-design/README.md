@@ -6,8 +6,9 @@ Design a benchmark for our fixed ZML/LLMD server on one MI355X. Measure performa
 and show that your benchmark catches real problems without flagging ordinary noise.
 You are not asked to optimize the server or build an agent.
 
-> **Draft:** the measurement runner and validation fixtures still need to be supplied
-> and tested. The smoke client is not the runner. See [release status](../../docs/RELEASE_STATUS.md).
+> **Draft:** the live measurement runner and independent validation fixtures still
+> need to be supplied and tested. Try the [CPU replay preview](preview/README.md)
+> to see sample events and timing boundaries. See [release status](../../docs/RELEASE_STATUS.md).
 
 ## We provide at release
 

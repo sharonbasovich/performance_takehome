@@ -4,6 +4,18 @@ Replace this template. Keep claims tied to raw local measurement artifacts and i
 Label all results as development evidence: the official benchmark is private and runs
 offline after submission, so no official score or grading report is available here.
 
+## Decision summary
+
+In a few sentences, name the selected digest and describe the strongest supporting
+result, the most important trade-off, and the main limitation. Link to the experiment
+log and raw reports. Distinguish changes proposed by the agent from manual interventions.
+
+| Attempt | Hypothesis | Development result and gate | Decision | Effect on the next attempt | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| `results.tsv` row ID | One attributable change | Main gain or failure, including slow burst requests | Keep, reject, or inconclusive | What the agent did with the result | Raw report or failure log |
+
+Summarize representative attempts here. Keep the complete log in `harness/results.tsv`.
+
 ## Image and reproducible build
 
 Final digest, source revisions, build commands, runtime/compilation artifacts, and licenses.

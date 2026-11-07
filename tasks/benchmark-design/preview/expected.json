@@ -1,0 +1,29 @@
+[
+  {
+    "run_id": "r1",
+    "status": "valid",
+    "ttft_ms": 40,
+    "first_visible_answer_ms": 70,
+    "startup_ms": 140,
+    "accepted_slots": 2,
+    "missed_slots": 0
+  },
+  {
+    "run_id": "r2",
+    "status": "valid",
+    "ttft_ms": 40,
+    "first_visible_answer_ms": 200,
+    "startup_ms": 270,
+    "accepted_slots": 1,
+    "missed_slots": 3
+  },
+  {"run_id": "r3", "status": "invalid", "reason": "incorrect_answer"},
+  {"run_id": "r4", "status": "invalid", "reason": "incomplete_stream"},
+  {
+    "run_id": "r5",
+    "status": "inconclusive",
+    "reason": "missing_token_times",
+    "first_visible_answer_ms": 50,
+    "startup_ms": 120
+  }
+]

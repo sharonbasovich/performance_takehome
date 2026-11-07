@@ -10,6 +10,9 @@ Before an assignment begins, the organizer must provide its frozen starter commi
 approved time/resource allowance, deadline, validation commands, and hiring contact.
 Ask that contact about accommodations or any ambiguity before spending time or money.
 Use only the issued task resources; the proposed budgets are not spending authorization.
+Confirm the completed [candidate handoff](docs/CANDIDATE_HANDOFF.md) with your
+hiring contact before starting. It records the task, working preflight, rules
+for tool use and metering, and how to submit and reproduce the result.
 
 The interesting part should be the problem, not setup archaeology. Report broken setup
 rather than burning your effort allowance fixing our infrastructure. A careful experiment,

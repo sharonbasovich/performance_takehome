@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "task": "puzzle-design",
+  "status": "public-packaging-rehearsal",
+  "source": {
+    "repository": "REHEARSAL",
+    "commit": "REHEARSAL"
+  },
+  "public": {
+    "statement": "puzzle.md",
+    "answer_format": "UTF-8 JSON array of two distinct integers"
+  },
+  "private": {
+    "known_answer": "solution.json",
+    "worked_solution": "SOLUTION.md",
+    "verifier": "verify.py"
+  },
+  "protocol": {
+    "author_wall_minutes": 20,
+    "solver_wall_minutes": 20,
+    "final_answer_submissions": 1,
+    "astra_profile_digest": "REHEARSAL",
+    "author_start_receipt": "REHEARSAL",
+    "submission_receipt": "REHEARSAL"
+  },
+  "evidence": {
+    "report": "REPORT.md",
+    "author_tests": ["rehearse.py"],
+    "organizer_solver_result": null
+  }
+}

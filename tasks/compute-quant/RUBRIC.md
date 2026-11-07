@@ -38,8 +38,9 @@ An honest sparse-data/unidentified result is acceptable; a smooth curve with no 
 
 Published synthetic fixtures test plumbing and financial consistency, not forecast accuracy.
 The organizer may supply held-out perturbations of the same input schema; no hidden rubric
-or requirement to guess a future realized spot price. If a dated historical panel is later
-added, freeze the backtest/split and give it to everyone before the task begins.
+or requirement to guess a future realized spot price. A perturbed case checks what changes
+in the eligible evidence, cash flows, or confidence in the decision. If a dated historical
+panel is later added, freeze the backtest/split and give it to everyone before the task begins.
 
 ## Independence and cost
 
